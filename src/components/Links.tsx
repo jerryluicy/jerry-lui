@@ -1,5 +1,6 @@
 const links = [
   { icon: '🐙', text: 'GitHub', url: 'https://github.com/jerryluicy' },
+  { icon: '🦊', text: 'GitLab', url: 'https://gitlab.com/jerrylui' },
   { icon: '💼', text: 'LinkedIn', url: 'https://www.linkedin.com/in/jerry-lui' }
 ]
 

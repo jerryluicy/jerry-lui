@@ -1,8 +1,6 @@
 import { useEffect } from 'react'
 import Header from './components/Header'
 import Hero from './components/Hero'
-import Hobbies from './components/Hobbies'
-import WorkStyle from './components/WorkStyle'
 import Links from './components/Links'
 import Footer from './components/Footer'
 
@@ -28,6 +26,18 @@ function App() {
           <div id="hobbies" className="container">
             <h2 className="section-title">Hobbies & Interests</h2>
             <div className="grid-grid-4">
+              <a className="card hobby-card hobby-card-link" href="./hardware.html">
+                <div className="card-icon">💻</div>
+                <h3>Tech &amp; Hardware</h3>
+                <p>Keeping up with developer tools, setups, and how systems work under the hood.</p>
+                <span className="card-link-hint">read →</span>
+              </a>
+              <a className="card hobby-card hobby-card-link" href="./coffee.html">
+                <div className="card-icon">☕</div>
+                <h3>Coffee</h3>
+                <p>Picky coffee drinker.</p>
+                <span className="card-link-hint">read →</span>
+              </a>
               <div className="card hobby-card">
                 <div className="card-icon">🏔️</div>
                 <h3>Hiking</h3>
@@ -39,19 +49,14 @@ function App() {
                 <p>Always down for a good doubles match.</p>
               </div>
               <div className="card hobby-card">
-                <div className="card-icon">💻</div>
-                <h3>Tech & Hardware</h3>
-                <p>Keeping up with developer tools, setups, and how systems work under the hood.</p>
-              </div>
-              <div className="card hobby-card">
                 <div className="card-icon">⌨️</div>
                 <h3>Mechanical Keyboards</h3>
                 <p>Switches, layouts, and way too much time fine-tuning sound and feel.</p>
               </div>
               <div className="card hobby-card">
                 <div className="card-icon">🎵</div>
-                <h3>Cantopop</h3>
-                <p>Always on repeat.</p>
+                <h3>Canto &amp; Mandopop</h3>
+                <p>Currently having MC Cheung on repeat.</p>
               </div>
             </div>
           </div>
@@ -61,9 +66,10 @@ function App() {
             <h2 className="section-title">How I Like to Work</h2>
             <div className="work-style-card">
               <p className="work-text">
+                Local AI LLMs are what I am tinkering with now, used to build side projects
+                on my own hardware.
                 I'm pragmatic and architecture-focused. I care about clear trade-offs, fast feedback loops,
                 and building software that solves real business problems cleanly without unnecessary complexity.
-                Right now, I'm also tinkering with local AI models to help build side projects.
               </p>
             </div>
           </div>
