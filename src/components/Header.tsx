@@ -1,5 +1,17 @@
-function Header({ hrefPrefix = '' }: { hrefPrefix?: string }) {
-  const url = (hash: string) => hrefPrefix + hash
+export type PageName = 'home' | 'hardware' | 'coffee'
+
+// Sub-pages live one directory deep relative to the home page; the home page
+// itself links to "#about" etc. without a prefix and shows no Home tab.
+const NAV_TABS = [
+  { label: 'About', hash: '#about' },
+  { label: 'Hobbies', hash: '#hobbies' },
+  { label: 'Philosophy', hash: '#work' },
+  { label: 'Links', hash: '#links' },
+]
+
+function Header({ page }: { page: PageName }) {
+  const isHome = page === 'home'
+  const prefix = isHome ? '' : './'
 
   return (
     <header className="header">
@@ -9,11 +21,10 @@ function Header({ hrefPrefix = '' }: { hrefPrefix?: string }) {
           <span className="logo-tagline">Software Engineer</span>
         </div>
         <div className="nav-links">
-          {hrefPrefix ? <a href={hrefPrefix} className="nav-link">Home</a> : null}
-          <a href={url('#about')} className="nav-link">About</a>
-          <a href={url('#hobbies')} className="nav-link">Hobbies</a>
-          <a href={url('#work')} className="nav-link">Philosophy</a>
-          <a href={url('#links')} className="nav-link">Links</a>
+          {isHome ? null : <a href="./" className="nav-link">Home</a>}
+          {NAV_TABS.map(tab => (
+            <a key={tab.hash} href={prefix + tab.hash} className="nav-link">{tab.label}</a>
+          ))}
         </div>
       </nav>
     </header>

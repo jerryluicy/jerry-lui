@@ -20,6 +20,32 @@
   --radius-sm: 3px;
   --transition-fast: 0.15s ease;
   --transition-base: 0.2s ease;
+  /* Shared tape shape and stamp artwork; per-sheet rules keep their own
+     colour, size, tilt, and placement. */
+  --tape-shape: polygon(2% 6%, 98% 0%, 100% 94%, 4% 100%, 0% 40%);
+  --stamp-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 60'%3E%3Crect x='3' y='3' width='84' height='54' rx='4' fill='none' stroke='%23ff6a3d' stroke-width='2'/%3E%3Crect x='9' y='9' width='72' height='42' rx='2' fill='none' stroke='%23ff6a3d' stroke-width='1' stroke-dasharray='3 3'/%3E%3C/svg%3E");
+}
+
+/* Taped sheets: the common tape/stamp scaffolding. Each sheet's own rule
+   below sets its colour, size, tilt, and placement. */
+.hero-content::before,
+.hero-portrait::before,
+.hobby-card::before,
+.work-style-card::before,
+.build-card::before {
+  content: '';
+  position: absolute;
+  clip-path: var(--tape-shape);
+}
+
+.hero-content::after,
+.work-style-card::after,
+.link-card::after {
+  content: '';
+  position: absolute;
+  background-image: var(--stamp-image);
+  background-repeat: no-repeat;
+  filter: url(#ink-bleed-heavy);
 }
 
 * {
@@ -157,28 +183,20 @@ a {
 }
 
 .hero-content::before {
-  content: '';
-  position: absolute;
   top: -14px;
   left: 6%;
   width: 96px;
   height: 26px;
   background: var(--accent-secondary);
   opacity: 0.6;
-  clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 4% 100%, 0% 40%);
   transform: rotate(-6deg);
 }
 
 .hero-content::after {
-  content: '';
-  position: absolute;
   bottom: 10px;
   right: 12px;
   width: 76px;
   height: 50px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 60'%3E%3Crect x='3' y='3' width='84' height='54' rx='4' fill='none' stroke='%23ff6a3d' stroke-width='2'/%3E%3Crect x='9' y='9' width='72' height='42' rx='2' fill='none' stroke='%23ff6a3d' stroke-width='1' stroke-dasharray='3 3'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  filter: url(#ink-bleed-heavy);
 }
 
 .hero-container::before {
@@ -210,15 +228,12 @@ a {
 }
 
 .hero-portrait::before {
-  content: '';
-  position: absolute;
   top: -12px;
   left: 62%;
   width: 70px;
   height: 20px;
   background: var(--pastel-pink);
   opacity: 0.55;
-  clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 4% 100%, 0% 40%);
   transform: rotate(-5deg);
 }
 
@@ -292,15 +307,12 @@ a {
 }
 
 .hobby-card::before {
-  content: '';
-  position: absolute;
   top: -11px;
   left: 14px;
   width: 76px;
   height: 22px;
   background: var(--accent-secondary);
   opacity: 0.55;
-  clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 4% 100%, 0% 40%);
   transform: rotate(-5deg);
 }
 
@@ -355,28 +367,20 @@ p {
 }
 
 .work-style-card::before {
-  content: '';
-  position: absolute;
   top: -12px;
   left: 8%;
   width: 90px;
   height: 24px;
   background: var(--powder-blue);
   opacity: 0.55;
-  clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 4% 100%, 0% 40%);
   transform: rotate(-4deg);
 }
 
 .work-style-card::after {
-  content: '';
-  position: absolute;
   bottom: 12px;
   right: 14px;
   width: 70px;
   height: 46px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 60'%3E%3Crect x='3' y='3' width='84' height='54' rx='4' fill='none' stroke='%23ff6a3d' stroke-width='2'/%3E%3Crect x='9' y='9' width='72' height='42' rx='2' fill='none' stroke='%23ff6a3d' stroke-width='1' stroke-dasharray='3 3'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  filter: url(#ink-bleed-heavy);
 }
 
 .work-text {
@@ -414,15 +418,10 @@ p {
 }
 
 .link-card::after {
-  content: '';
-  position: absolute;
   top: 14px;
   right: 16px;
   width: 66px;
   height: 44px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 60'%3E%3Crect x='3' y='3' width='84' height='54' rx='4' fill='none' stroke='%23ff6a3d' stroke-width='2'/%3E%3Crect x='9' y='9' width='72' height='42' rx='2' fill='none' stroke='%23ff6a3d' stroke-width='1' stroke-dasharray='3 3'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  filter: url(#ink-bleed-heavy);
 }
 
 .link-card:hover {
@@ -465,15 +464,12 @@ p {
 }
 
 .build-card::before {
-  content: '';
-  position: absolute;
   top: -13px;
   left: 8%;
   width: 90px;
   height: 24px;
   background: var(--powder-blue);
   opacity: 0.5;
-  clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 4% 100%, 0% 40%);
   transform: rotate(-5deg);
 }
 
