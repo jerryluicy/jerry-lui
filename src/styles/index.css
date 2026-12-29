@@ -15,12 +15,9 @@
   --powder-blue: #8fc7dd;
   --pastel-pink: #f2b8d0;
   --border-color: rgba(26, 23, 20, 0.22);
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
   --shadow-md: 0 8px 18px rgba(26, 23, 20, 0.10);
   --shadow-lg: 0 16px 30px rgba(26, 23, 20, 0.16);
   --radius-sm: 3px;
-  --radius-md: 4px;
-  --radius-lg: 6px;
   --transition-fast: 0.15s ease;
   --transition-base: 0.2s ease;
 }
@@ -125,12 +122,6 @@ a {
   background: var(--accent-secondary);
 }
 
-.nav-link.active {
-  background: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: var(--bg-secondary);
-  transform: rotate(0.4deg);
-}
 
 .nav-link:focus-visible {
   outline: 2px solid var(--accent-primary);
