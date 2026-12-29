@@ -19,7 +19,7 @@ function CoffeePage() {
 
             <div className="build-list">
               <div className="build-card">
-                <img className="build-photo" src="./coffee_bar.png" alt="Jerry's coffee bar setup" />
+                <img className="build-photo" src="./coffee_bar.jpg" alt="Jerry's coffee bar setup" />
                 <h2 className="build-title">The bar · Profitec Ride + DF64</h2>
                 <p className="build-caption">
                   A Profitec Ride espresso machine and a DF64 grinder. Single dose in,

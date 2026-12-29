@@ -18,7 +18,7 @@ function HardwarePage() {
 
             <div className="build-list">
               <div className="build-card">
-                <img className="build-photo" src="./rtx4080.png" alt="Jerry's RTX 4080 PC build" />
+                <img className="build-photo" src="./rtx4080.jpg" alt="Jerry's RTX 4080 PC build" />
                 <h2 className="build-title">RTX 4080</h2>
                 <p className="build-caption">
                   This site is one of the things it produced thanks to local AI models.
@@ -26,7 +26,7 @@ function HardwarePage() {
               </div>
 
               <div className="build-card">
-                <img className="build-photo" src="./gtx1080.png" alt="Jerry's GTX 1080 PC build" />
+                <img className="build-photo" src="./gtx1080.jpg" alt="Jerry's GTX 1080 PC build" />
                 <h2 className="build-title">GTX 1080</h2>
                 <p className="build-caption">
                   The GTX 1080 launch felt like a leap, a huge jump over the R9 390, and I
